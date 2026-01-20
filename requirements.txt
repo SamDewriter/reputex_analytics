@@ -2,3 +2,6 @@ requests
 beautifulsoup4
 pandas
 lxml
+playwright
+psycopg2-binary
+python-dotenv
